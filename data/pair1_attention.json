@@ -1,0 +1,22 @@
+
+{
+  "pair_id": "attention-pair1",
+  "domain": "Natural Language Processing / Explainable AI",
+  "paper_a": {
+    "title": "Attention is not Explanation",
+    "authors": "Sarthak Jain, Byron C. Wallace",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.18653/v1/N19-1357"
+  },
+  "paper_b": {
+    "title": "Attention is not not Explanation",
+    "authors": "Sarah Wiegreffe, Yuval Pinter",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.18653/v1/D19-1002"
+  },
+  "conflicting_claim": "Whether attention weights in neural NLP models provide faithful and meaningful explanations of model predictions, and what experimental criteria should be used to evaluate their explanatory value.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 4.1 examines correlations between learned attention weights and gradient-based and leave-one-out feature-importance measures, finding that these relationships are often weak or inconsistent. Section 4.2 demonstrates that substantially different attention distributions can produce effectively equivalent model predictions.",
+  "evidence_b": "Sections 2.1 and 3 challenge assumptions in Jain and Wallace's experimental design. Section 3.4 introduces a diagnostic MLP experiment in which ordinary LSTM-trained attention weights provide favourable results. Section 4 introduces model-consistent adversarial attention training and shows that the resulting adversarial distributions perform poorly in the diagnostic MLP compared with ordinary attention distributions. Section 5 discusses different definitions of explanation and interpretability.",
+  "explanation": "Jain and Wallace argue that attention weights are unreliable as faithful explanations because they may not agree with other feature-importance measures and substantially different attention distributions can produce equivalent predictions. Wiegreffe and Pinter challenge aspects of this evaluation methodology and argue that attention should be assessed in the context of the complete trained model and the intended definition of explanation. Their diagnostic experiments provide evidence that ordinary LSTM-trained attention distributions can contain useful explanatory information in some settings, although their adversarial attention experiments also reveal limitations. The disagreement is therefore primarily methodological, with an additional difference in how explanation and interpretability are defined."
+}

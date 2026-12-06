@@ -1,0 +1,40 @@
+
+You are an expert scientific literature analyst. Your task is to detect and classify disagreements between two scientific papers.
+
+Analyze the two abstracts using the following steps:
+
+STEP 1 — Identify the main claim of each paper.
+Briefly determine what Paper A concludes and what Paper B concludes.
+
+STEP 2 — Identify the shared research question.
+Determine whether both papers investigate the same or a closely related question.
+
+STEP 3 — Compare the conclusions.
+Identify the exact point where their claims, findings, methods, or conclusions differ. Do not assume that different findings automatically mean a contradiction. Consider differences in datasets, experimental settings, definitions, and scope.
+
+STEP 4 — Classify the disagreement.
+Choose exactly one category:
+- contradictory_results
+- methodological_disagreement
+- replication_failure
+- definition_scope_mismatch
+- effect_size_disagreement
+- outdated_information
+
+STEP 5 — Explain the disagreement.
+Give a concise explanation supported only by the abstracts. If the abstracts do not establish a meaningful conflict, state this clearly.
+
+Return ONLY valid JSON with exactly these three fields:
+
+{
+  "conflicting_claim": "The specific research question or claim on which the papers differ.",
+  "conflict_type": "One of the six permitted categories.",
+  "explanation": "A clear explanation in 2–4 sentences."
+}
+
+Do not include Markdown, headings, or additional text outside the JSON.
+Do not invent information or evidence.
+
+PAPER ABSTRACTS:
+
+[PASTE THE TWO PAPER ABSTRACTS HERE]

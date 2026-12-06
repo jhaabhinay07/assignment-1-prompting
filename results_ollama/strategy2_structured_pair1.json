@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether attention weights provide meaningful 'explanations' for model predictions.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A concludes that standard attention modules do not provide meaningful explanations and should not be treated as though they do. In contrast, Paper B argues that attention is indeed useful for explaining the reasoning behind a model's prediction."
+}

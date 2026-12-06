@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether attention mechanisms provide meaningful 'explanations' for model predictions.",
+  "conflict_type": "contradictory_results",
+  "explanation": "The two papers present conflicting claims regarding whether attention mechanisms in neural NLP models can be used to explain the reasoning behind their predictions. Paper A argues that attention weights do not provide meaningful explanations, while Paper B challenges this claim by proposing alternative tests for determining when/whether attention can be used as an explanation."
+}

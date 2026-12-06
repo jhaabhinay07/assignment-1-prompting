@@ -1,0 +1,50 @@
+{
+  "model": "qwen2.5:1.5b",
+  "temperature": 0,
+  "started_utc": "2026-12-06T11:23:41.596736+00:00",
+  "runs": [
+    {
+      "pair": "pair1",
+      "strategy": "strategy1_direct",
+      "status": "success",
+      "time_seconds": 29.23,
+      "output": "strategy1_direct_pair1.json"
+    },
+    {
+      "pair": "pair1",
+      "strategy": "strategy2_structured",
+      "status": "success",
+      "time_seconds": 20.54,
+      "output": "strategy2_structured_pair1.json"
+    },
+    {
+      "pair": "pair2",
+      "strategy": "strategy1_direct",
+      "status": "success",
+      "time_seconds": 22.65,
+      "output": "strategy1_direct_pair2.json"
+    },
+    {
+      "pair": "pair2",
+      "strategy": "strategy2_structured",
+      "status": "success",
+      "time_seconds": 22.12,
+      "output": "strategy2_structured_pair2.json"
+    },
+    {
+      "pair": "pair3",
+      "strategy": "strategy1_direct",
+      "status": "success",
+      "time_seconds": 20.17,
+      "output": "strategy1_direct_pair3.json"
+    },
+    {
+      "pair": "pair3",
+      "strategy": "strategy2_structured",
+      "status": "success",
+      "time_seconds": 21.6,
+      "output": "strategy2_structured_pair3.json"
+    }
+  ],
+  "finished_utc": "2026-12-06T11:25:58.210989+00:00"
+}

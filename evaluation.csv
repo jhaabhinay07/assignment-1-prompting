@@ -1,0 +1,7 @@
+pair_id,strategy,conflict_type_correct,claim_correct,explanation_quality,comments
+attention-pair1,strategy1,No,Yes,3,"Identifies the central debate but incorrectly classifies the methodological disagreement as contradictory results."
+attention-pair1,strategy2,No,Partial,2,"Misclassifies the disagreement and overstates Paper B by claiming that it establishes attention is useful as an explanation."
+batchnorm-pair2,strategy1,Yes,Yes,4,"Correctly identifies the disagreement between internal covariate shift and optimization landscape smoothness."
+batchnorm-pair2,strategy2,Yes,Yes,4,"Correctly identifies both proposed mechanisms and their different interpretations."
+tabular-pair3,strategy1,No,Partial,2,"Recognizes the comparison between tree-based models and deep learning but misses the benchmark-scope distinction."
+tabular-pair3,strategy2,No,Partial,2,"Recognizes the broad disagreement but incorrectly frames the different benchmark conclusions as contradictory results."

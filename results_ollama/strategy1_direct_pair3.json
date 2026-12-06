@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The superiority of tree-based models over deep learning in tabular data",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A presents a comparison of various deep learning architectures and concludes that there is no universally superior solution. In contrast, Paper B argues that tree-based models remain state-of-the-art on medium-sized datasets even without accounting for their superior speed."
+}

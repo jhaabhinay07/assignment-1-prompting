@@ -1,0 +1,13 @@
+# Exclude earlier manually prepared outputs
+results/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
